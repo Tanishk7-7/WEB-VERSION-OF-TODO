@@ -3,6 +3,7 @@ import func as f
 
 
 todos = f.get_todos()
+st.set_page_config(layout='wide')
 
 def add_todo():
 
